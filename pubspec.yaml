@@ -1,0 +1,45 @@
+name: indirim_sepeti
+description: Esnafların indirim ilanlarını dijitalleştiren platform
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+
+  # Backend
+  supabase_flutter: ^2.5.0
+
+  # AI
+  google_generative_ai: ^0.4.7
+
+  # Ses tanıma
+  speech_to_text: ^7.0.0
+
+  # UI & Animasyonlar
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.1
+
+  # Yardımcı
+  intl: ^0.19.0
+  curved_navigation_bar: ^1.0.6
+  flutter_markdown: ^0.7.1
+
+  # QR Kod
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
